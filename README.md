@@ -5,6 +5,7 @@
 This repository contains a collection of self-hosted tools and services that can serve as building blocks for your projects.
 
 ## API Gateway
+- [ai-panel](https://github.com/ai-dashboad/ai-panel) - A self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
 - [Pingoo](https://github.com/pingooio/pingoo) - A load balancer, API gateway and reverse proxy with built-in service discovery, GeoIP, WAF and bot protection.
 
 ## Authorization
