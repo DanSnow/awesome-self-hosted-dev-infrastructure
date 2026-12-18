@@ -2,6 +2,9 @@
 category:
   name: API Gateway
 items:
+  - name: ai-panel
+    url: https://github.com/ai-dashboad/ai-panel
+    description: A self-hosted AI API gateway and token relay with OpenAI and Anthropic compatibility, key-pool failover, rate limits, and prepaid usage billing.
   - name: Pingoo
     url: https://github.com/pingooio/pingoo
     description: A load balancer, API gateway and reverse proxy with built-in service discovery, GeoIP, WAF and bot protection.
